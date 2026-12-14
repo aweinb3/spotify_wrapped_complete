@@ -32,7 +32,7 @@ if uploaded_files:
         # Convert ms_played to s_played
         df['s_played'] = df['ms_played'] / 1000
         
-        st.success(f"✅ Loaded {len(df):,} streams from {len(uploaded_files)} file(s)")
+        st.success(f"Loaded {len(df):,} streams from {len(uploaded_files)} file(s)")
         
         # Get date range from data
         min_date = df['ts'].min()
@@ -199,7 +199,7 @@ if uploaded_files:
         st.write("Make sure you're uploading valid Spotify Extended Streaming History JSON files.")
 
 else:
-    st.info("👆 Upload your Spotify JSON files to get started")
+    st.info("Upload your Spotify JSON files to get started")
     st.markdown("""
     ### How to get your data:
     1. Go to your [Spotify Account Privacy Settings](https://www.spotify.com/account/privacy/)
