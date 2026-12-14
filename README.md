@@ -8,4 +8,4 @@ Users can upload their “Extended Streaming History” JSON files from Spotify 
 
 Tools: Python (pandas, Plotly, Streamlit)
 
-Live app: https://spotifywrappedcomplete.streamlit.app/
+Live app: [https://spotifywrappedcomplete.streamlit.app/](https://wrappedplus.streamlit.app)
