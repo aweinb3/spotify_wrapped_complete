@@ -9,3 +9,5 @@ Users can upload their “Extended Streaming History” JSON files from Spotify 
 Tools: Python (pandas, Plotly, Streamlit)
 
 Live app: [wrappedplus.streamlit.app](https://wrappedplus.streamlit.app)
+
+This was the precursor/inspiration behind Ampersound.
