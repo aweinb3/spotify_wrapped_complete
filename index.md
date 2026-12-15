@@ -35,5 +35,5 @@ This is intentionally an MVP, but I hope to expand it in the future. I'm already
 - Connecting to more insights via Spotify's API (genres, artist popularity)
 - More behavioural insights (already looking into skip rates, seasonal trends, etc.)
 
-*Avi here a year later: this was indeed expanded dramatically. The Spotify integration didn't work as they heavily restrict building apps on their API, but I built an app on the first.fm platform (a music tracking software) which peaked at close to 300 users. I shut down that app since I was bleeding money on storage costs and there was no path to commercialization due to API constraints.
+*Avi here a year later: this was indeed expanded dramatically. The Spotify integration didn't work as they heavily restrict building apps on their API, but I built an app on the first.fm platform (a music tracking software) which peaked at close to 300 users. I shut down that app since I was bleeding money on storage costs and there was no path to monetization due to API constraints.
 I then pivoted to a concert tracking app which is now in beta testing (as of Dec 2026) and uses no external app APIs :)*
