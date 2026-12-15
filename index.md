@@ -25,7 +25,7 @@ To make the project usable by others, I added a lightweight frontend UI using st
 - Plotly
 
 ## 4. Takeaways & Next Steps
-I ended up learning much more from this project than initially intended. Beyond an exercise to reinforce my pandas skills, and an excuse to reminisce on my favourite albums through high school, it forced me to think about:  
+I ended up learning much more from this project than initially intended. Beyond an exercise to reinforce my pandas skills and an excuse to reminisce on my favourite albums through high school, it forced me to think about:  
 - Data ingestion from raw user files
 - Cleaning messy real-world data
 - Translating analysis into a usable interface
@@ -33,5 +33,7 @@ I ended up learning much more from this project than initially intended. Beyond 
 
 This is intentionally an MVP, but I hope to expand it in the future. I'm already thinking about.
 - Connecting to more insights via Spotify's API (genres, artist popularity)
-- More behavioral insights (already looking into skip rates, seasonal trends, etc.)
-- Building a more enjoyable UI in framer.
+- More behavioural insights (already looking into skip rates, seasonal trends, etc.)
+
+Avi here a year later: this was indeed expanded dramatically. The Spotify integration didn't work as they heavily restrict building apps on their API, but I built an app on the first.fm platform (a music tracking software) which peaked at close to 300 users. I shut down that app since I was bleeding money on storage costs and there was no path to commercialization due to API constraints.
+I then pivoted to a concert tracking app which is now in beta testing (as of Dec 2026) and uses no external app APIs :)
